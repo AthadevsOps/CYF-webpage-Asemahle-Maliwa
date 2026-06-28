@@ -1,0 +1,17 @@
+body {
+  background-color: pink;
+}
+
+.education-aspirations {
+  color: blue;
+}
+
+#highlight-education {
+  color: green;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
